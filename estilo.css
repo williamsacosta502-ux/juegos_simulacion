@@ -1,0 +1,73 @@
+body{
+    background-color: aquamarine;
+     margin: 0;
+     padding: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+ p{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    line-height: 1.5;
+    text-align: left; 
+     }
+  h1{color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+     }
+     ul{color: black;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+       }
+  ol{color: black;
+     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+     }
+.nav-enlace{
+      background-color: aquamarine;
+      color: black;
+      padding: 10px 30px;
+  
+}
+  .nav-enlace:hover{
+      background-color: lightblue;
+  }
+  nav{
+      background-color: blue;
+      padding: 10px;
+      display: flex;
+      justify-content: space-around;
+  }
+  header, section, footer{
+      padding: 20px;
+      color: black;
+      border:2px solid #ccc ;
+  }
+  header{
+      border:2px solid black ;
+      background-color:aquamarine;
+  }
+  section{
+      border: 2px solid black; 
+      background-color: aquamarine;
+      min-height: 200px;
+  }
+  footer{
+      border: 2px solid black;
+      background-color: #343a40;
+      text-align: center;
+  }
+  .grid{
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 1fr 1fr;
+      height: 100vh;
+  }
+  section{
+      border: 2px solid blue;
+      padding: 20px;
+      box-sizing: border-box;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+  }
+  .s1{ background-color: aquamarine;}
+  .s2{ background-color: aquamarine;}
+  .s3{ background-color: aquamarine;}
+  .s4{ background-color: aquamarine;}
